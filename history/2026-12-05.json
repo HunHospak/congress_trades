@@ -1,14 +1,64 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T11:04:56+00:00",
+  "generated_at": "2026-12-05T03:39:58+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "lookback_days": 45,
-    "recent_count": 227,
+    "recent_count": 219,
     "recent": [
+      {
+        "ticker": "MRVL",
+        "member": "Harriet Hageman",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-17",
+        "disclosed_at": "2026-12-03",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+      },
+      {
+        "ticker": "PEP",
+        "member": "Harriet Hageman",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-09",
+        "disclosed_at": "2026-12-03",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+      },
+      {
+        "ticker": "PEP",
+        "member": "Harriet Hageman",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-09",
+        "disclosed_at": "2026-12-03",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+      },
+      {
+        "ticker": "TGT",
+        "member": "Harriet Hageman",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-03",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+      },
+      {
+        "ticker": "UNP",
+        "member": "Harriet Hageman",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-03",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
+      },
       {
         "ticker": "AMH",
         "member": "William R. Keating",
@@ -258,70 +308,26 @@
         "traded_at": "2026-11-06",
         "disclosed_at": "2026-12-01",
         "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "PANW",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "PEP",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "PNC",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "PG",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "QCOM",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
       }
     ],
     "most_traded": [
       {
         "ticker": "PG",
-        "trades": 7,
+        "trades": 6,
         "buys": 4,
-        "sells": 3
+        "sells": 2
       },
       {
         "ticker": "PLD",
         "trades": 6,
         "buys": 6,
         "sells": 0
+      },
+      {
+        "ticker": "PEP",
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
       },
       {
         "ticker": "VZ",
@@ -366,12 +372,6 @@
         "sells": 4
       },
       {
-        "ticker": "AVGO",
-        "trades": 4,
-        "buys": 2,
-        "sells": 2
-      },
-      {
         "ticker": "CVS",
         "trades": 4,
         "buys": 0,
@@ -390,16 +390,22 @@
         "sells": 0
       },
       {
+        "ticker": "TGT",
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      {
+        "ticker": "UNP",
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      {
         "ticker": "MRK",
         "trades": 3,
         "buys": 0,
         "sells": 3
-      },
-      {
-        "ticker": "PEP",
-        "trades": 3,
-        "buys": 1,
-        "sells": 2
       },
       {
         "ticker": "ROK",
@@ -414,13 +420,13 @@
         "sells": 1
       },
       {
-        "ticker": "DG",
+        "ticker": "AVGO",
         "trades": 3,
-        "buys": 0,
-        "sells": 3
+        "buys": 1,
+        "sells": 2
       },
       {
-        "ticker": "LLY",
+        "ticker": "DG",
         "trades": 3,
         "buys": 0,
         "sells": 3
@@ -450,10 +456,10 @@
         "sells": 1
       },
       {
-        "ticker": "V",
-        "trades": 3,
-        "buys": 0,
-        "sells": 3
+        "ticker": "MRVL",
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
       },
       {
         "ticker": "INTU",
@@ -484,21 +490,15 @@
         "trades": 2,
         "buys": 1,
         "sells": 1
-      },
-      {
-        "ticker": "MCK",
-        "trades": 2,
-        "buys": 0,
-        "sells": 2
       }
     ],
     "top_members": [
       {
         "member": "Harriet Hageman",
         "chamber": "House",
-        "trades": 163,
-        "buys": 73,
-        "sells": 90,
+        "trades": 168,
+        "buys": 75,
+        "sells": 93,
         "buy_bias": 0.45
       },
       {
@@ -508,14 +508,6 @@
         "buys": 1,
         "sells": 38,
         "buy_bias": 0.03
-      },
-      {
-        "member": "David J. Taylor",
-        "chamber": "House",
-        "trades": 13,
-        "buys": 5,
-        "sells": 8,
-        "buy_bias": 0.38
       },
       {
         "member": "Robert For Onder",
@@ -543,6 +535,26 @@
       }
     ],
     "by_ticker": {
+      "MRVL": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "PEP": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "TGT": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "UNP": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
       "AMH": {
         "trades": 1,
         "buys": 0,
@@ -663,20 +675,15 @@
         "buys": 0,
         "sells": 2
       },
-      "PEP": {
-        "trades": 3,
-        "buys": 1,
-        "sells": 2
-      },
       "PNC": {
         "trades": 2,
         "buys": 0,
         "sells": 2
       },
       "PG": {
-        "trades": 7,
+        "trades": 6,
         "buys": 4,
-        "sells": 3
+        "sells": 2
       },
       "QCOM": {
         "trades": 1,
@@ -854,8 +861,8 @@
         "sells": 1
       },
       "AVGO": {
-        "trades": 4,
-        "buys": 2,
+        "trades": 3,
+        "buys": 1,
         "sells": 2
       },
       "SCHW": {
@@ -924,9 +931,9 @@
         "sells": 3
       },
       "LLY": {
-        "trades": 3,
+        "trades": 1,
         "buys": 0,
-        "sells": 3
+        "sells": 1
       },
       "EME": {
         "trades": 1,
@@ -964,9 +971,9 @@
         "sells": 1
       },
       "HD": {
-        "trades": 2,
+        "trades": 1,
         "buys": 1,
-        "sells": 1
+        "sells": 0
       },
       "HONA": {
         "trades": 1,
@@ -996,11 +1003,6 @@
       "MRSH": {
         "trades": 2,
         "buys": 2,
-        "sells": 0
-      },
-      "MRVL": {
-        "trades": 1,
-        "buys": 1,
         "sells": 0
       },
       "MCD": {
@@ -1093,11 +1095,6 @@
         "buys": 2,
         "sells": 0
       },
-      "TGT": {
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
-      },
       "TSLA": {
         "trades": 1,
         "buys": 1,
@@ -1118,20 +1115,15 @@
         "buys": 0,
         "sells": 1
       },
-      "UNP": {
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
-      },
       "UPS": {
         "trades": 3,
         "buys": 2,
         "sells": 1
       },
       "V": {
-        "trades": 3,
+        "trades": 1,
         "buys": 0,
-        "sells": 3
+        "sells": 1
       },
       "WMT": {
         "trades": 5,
@@ -1162,32 +1154,12 @@
         "trades": 2,
         "buys": 0,
         "sells": 2
-      },
-      "ETN": {
-        "trades": 2,
-        "buys": 2,
-        "sells": 0
-      },
-      "IBP": {
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      "KR": {
-        "trades": 2,
-        "buys": 0,
-        "sells": 2
-      },
-      "LRCX": {
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
       }
     },
     "source_coverage": {
       "House": "official_public_PTR_PDF_sample",
       "Senate": "unavailable",
-      "reports_in_window": 54,
+      "reports_in_window": 57,
       "reports_attempted": 20,
       "reports_with_supported_stock_rows": 6,
       "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
