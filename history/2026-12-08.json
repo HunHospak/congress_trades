@@ -1,13 +1,13 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T03:39:58+00:00",
+  "generated_at": "2026-12-08T07:44:42+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-08",
     "lookback_days": 45,
-    "recent_count": 219,
+    "recent_count": 217,
     "recent": [
       {
         "ticker": "MRVL",
@@ -523,14 +523,6 @@
         "trades": 5,
         "buys": 0,
         "sells": 5,
-        "buy_bias": 0.0
-      },
-      {
-        "member": "Byron Donalds",
-        "chamber": "House",
-        "trades": 2,
-        "buys": 0,
-        "sells": 2,
         "buy_bias": 0.0
       }
     ],
@@ -1149,22 +1141,18 @@
         "trades": 1,
         "buys": 0,
         "sells": 1
-      },
-      "ZTS": {
-        "trades": 2,
-        "buys": 0,
-        "sells": 2
       }
     },
     "source_coverage": {
       "House": "official_public_PTR_PDF_sample",
       "Senate": "unavailable",
-      "reports_in_window": 57,
+      "reports_in_window": 58,
       "reports_attempted": 20,
-      "reports_with_supported_stock_rows": 6,
+      "reports_with_supported_stock_rows": 5,
       "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
     },
     "source_errors": [
+      "no_supported_stock_rows",
       "no_supported_stock_rows",
       "no_supported_stock_rows",
       "no_supported_stock_rows",
@@ -1182,5 +1170,5 @@
     ],
     "disclaimer": "Congressional financial disclosures (public record). Informational only, not investment advice."
   },
-  "notes": "Partial House-only sample: 6/20 reports contained supported stock rows; Senate/scanned or unsupported rows excluded. Amendments may repeat transactions."
+  "notes": "Partial House-only sample: 5/20 reports contained supported stock rows; Senate/scanned or unsupported rows excluded. Amendments may repeat transactions."
 }
