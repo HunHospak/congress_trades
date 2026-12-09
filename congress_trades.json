@@ -1,11 +1,11 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T07:44:42+00:00",
+  "generated_at": "2026-12-09T06:47:45+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "lookback_days": 45,
     "recent_count": 217,
     "recent": [
@@ -1146,7 +1146,7 @@
     "source_coverage": {
       "House": "official_public_PTR_PDF_sample",
       "Senate": "unavailable",
-      "reports_in_window": 58,
+      "reports_in_window": 60,
       "reports_attempted": 20,
       "reports_with_supported_stock_rows": 5,
       "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
