@@ -1,13 +1,13 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T11:35:34+00:00",
+  "generated_at": "2026-12-12T11:52:10+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "lookback_days": 45,
-    "recent_count": 58,
+    "recent_count": 19,
     "recent": [
       {
         "ticker": "BEP",
@@ -198,116 +198,6 @@
         "traded_at": "2026-11-24",
         "disclosed_at": "2026-12-03",
         "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
-      },
-      {
-        "ticker": "AMH",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "ARMK",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "AZO",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "BJ",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "CACI",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "CDW",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "CSGP",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "FISV",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "ICE",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "INTU",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-      },
-      {
-        "ticker": "ISRG",
-        "member": "William R. Keating",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-06",
-        "disclosed_at": "2026-12-01",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
       }
     ],
     "most_traded": [
@@ -316,12 +206,6 @@
         "trades": 3,
         "buys": 3,
         "sells": 0
-      },
-      {
-        "ticker": "PEP",
-        "trades": 3,
-        "buys": 2,
-        "sells": 1
       },
       {
         "ticker": "GEHC",
@@ -342,34 +226,16 @@
         "sells": 0
       },
       {
-        "ticker": "MSFT",
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
-      },
-      {
         "ticker": "PFE",
         "trades": 2,
         "buys": 2,
         "sells": 0
       },
       {
-        "ticker": "KKR",
+        "ticker": "PEP",
         "trades": 2,
-        "buys": 0,
-        "sells": 2
-      },
-      {
-        "ticker": "MCK",
-        "trades": 2,
-        "buys": 0,
-        "sells": 2
-      },
-      {
-        "ticker": "TMO",
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
+        "buys": 2,
+        "sells": 0
       },
       {
         "ticker": "BEP",
@@ -382,6 +248,12 @@
         "trades": 1,
         "buys": 0,
         "sells": 1
+      },
+      {
+        "ticker": "MSFT",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
       },
       {
         "ticker": "GWW",
@@ -400,107 +272,9 @@
         "trades": 1,
         "buys": 0,
         "sells": 1
-      },
-      {
-        "ticker": "AMH",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "ARMK",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "AZO",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "BJ",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "CACI",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "CDW",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "CSGP",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "FISV",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "ICE",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "INTU",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "ISRG",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "J",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "JPM",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "KLAC",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "LIN",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
       }
     ],
     "top_members": [
-      {
-        "member": "William R. Keating",
-        "chamber": "House",
-        "trades": 39,
-        "buys": 1,
-        "sells": 38,
-        "buy_bias": 0.03
-      },
       {
         "member": "Maria Elvira Salazar",
         "chamber": "House",
@@ -545,9 +319,9 @@
         "sells": 0
       },
       "MSFT": {
-        "trades": 2,
+        "trades": 1,
         "buys": 1,
-        "sells": 1
+        "sells": 0
       },
       "NVDA": {
         "trades": 3,
@@ -565,9 +339,9 @@
         "sells": 0
       },
       "PEP": {
-        "trades": 3,
+        "trades": 2,
         "buys": 2,
-        "sells": 1
+        "sells": 0
       },
       "TGT": {
         "trades": 1,
@@ -578,187 +352,18 @@
         "trades": 1,
         "buys": 0,
         "sells": 1
-      },
-      "AMH": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "ARMK": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "AZO": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "BJ": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "CACI": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "CDW": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "CSGP": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "FISV": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "ICE": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "INTU": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "ISRG": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "J": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "JPM": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "KKR": {
-        "trades": 2,
-        "buys": 0,
-        "sells": 2
-      },
-      "KLAC": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "LIN": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "LOW": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "MA": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "MCK": {
-        "trades": 2,
-        "buys": 0,
-        "sells": 2
-      },
-      "MRK": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "MCO": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "NOC": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "PANW": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "PNC": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "PG": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "QCOM": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "NOW": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "TMO": {
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
-      },
-      "TJX": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "TDG": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "URI": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "UNH": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "VEEV": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "VRTX": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
       }
     },
     "source_coverage": {
       "House": "official_public_PTR_PDF_sample",
       "Senate": "unavailable",
-      "reports_in_window": 72,
+      "reports_in_window": 68,
       "reports_attempted": 20,
-      "reports_with_supported_stock_rows": 3,
+      "reports_with_supported_stock_rows": 2,
       "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
     },
     "source_errors": [
+      "no_supported_stock_rows",
       "no_supported_stock_rows",
       "no_supported_stock_rows",
       "no_supported_stock_rows",
@@ -779,5 +384,5 @@
     ],
     "disclaimer": "Congressional financial disclosures (public record). Informational only, not investment advice."
   },
-  "notes": "Partial House-only sample: 3/20 reports contained supported stock rows; Senate/scanned or unsupported rows excluded. Amendments may repeat transactions."
+  "notes": "Partial House-only sample: 2/20 reports contained supported stock rows; Senate/scanned or unsupported rows excluded. Amendments may repeat transactions."
 }
