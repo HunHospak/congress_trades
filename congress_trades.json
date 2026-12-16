@@ -1,14 +1,34 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T16:03:05+00:00",
+  "generated_at": "2026-12-16T09:51:45+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "lookback_days": 45,
-    "recent_count": 19,
+    "recent_count": 16,
     "recent": [
+      {
+        "ticker": "PANW",
+        "member": "Jonathan Jackson",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-14",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+      },
+      {
+        "ticker": "WMB",
+        "member": "Jonathan Jackson",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-30",
+        "disclosed_at": "2026-12-14",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf"
+      },
       {
         "ticker": "BEP",
         "member": "Maria Elvira Salazar",
@@ -148,56 +168,6 @@
         "traded_at": "2026-11-05",
         "disclosed_at": "2026-12-08",
         "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf"
-      },
-      {
-        "ticker": "MRVL",
-        "member": "Harriet Hageman",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-17",
-        "disclosed_at": "2026-12-03",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
-      },
-      {
-        "ticker": "PEP",
-        "member": "Harriet Hageman",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-11-09",
-        "disclosed_at": "2026-12-03",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
-      },
-      {
-        "ticker": "PEP",
-        "member": "Harriet Hageman",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-09",
-        "disclosed_at": "2026-12-03",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
-      },
-      {
-        "ticker": "TGT",
-        "member": "Harriet Hageman",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-24",
-        "disclosed_at": "2026-12-03",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
-      },
-      {
-        "ticker": "UNP",
-        "member": "Harriet Hageman",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-24",
-        "disclosed_at": "2026-12-03",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf"
       }
     ],
     "most_traded": [
@@ -214,12 +184,6 @@
         "sells": 0
       },
       {
-        "ticker": "MRVL",
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
-      },
-      {
         "ticker": "META",
         "trades": 2,
         "buys": 2,
@@ -232,10 +196,16 @@
         "sells": 0
       },
       {
-        "ticker": "PEP",
-        "trades": 2,
-        "buys": 2,
+        "ticker": "PANW",
+        "trades": 1,
+        "buys": 1,
         "sells": 0
+      },
+      {
+        "ticker": "WMB",
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
       },
       {
         "ticker": "BEP",
@@ -250,6 +220,12 @@
         "sells": 1
       },
       {
+        "ticker": "MRVL",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      {
         "ticker": "MSFT",
         "trades": 1,
         "buys": 1,
@@ -260,18 +236,6 @@
         "trades": 1,
         "buys": 1,
         "sells": 0
-      },
-      {
-        "ticker": "TGT",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "UNP",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
       }
     ],
     "top_members": [
@@ -284,15 +248,25 @@
         "buy_bias": 0.93
       },
       {
-        "member": "Harriet Hageman",
+        "member": "Jonathan Jackson",
         "chamber": "House",
-        "trades": 5,
-        "buys": 2,
-        "sells": 3,
-        "buy_bias": 0.4
+        "trades": 2,
+        "buys": 1,
+        "sells": 1,
+        "buy_bias": 0.5
       }
     ],
     "by_ticker": {
+      "PANW": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "WMB": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
       "BEP": {
         "trades": 1,
         "buys": 1,
@@ -309,9 +283,9 @@
         "sells": 0
       },
       "MRVL": {
-        "trades": 2,
+        "trades": 1,
         "buys": 1,
-        "sells": 1
+        "sells": 0
       },
       "META": {
         "trades": 2,
@@ -337,27 +311,12 @@
         "trades": 1,
         "buys": 1,
         "sells": 0
-      },
-      "PEP": {
-        "trades": 2,
-        "buys": 2,
-        "sells": 0
-      },
-      "TGT": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "UNP": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
       }
     },
     "source_coverage": {
       "House": "official_public_PTR_PDF_sample",
       "Senate": "unavailable",
-      "reports_in_window": 64,
+      "reports_in_window": 67,
       "reports_attempted": 20,
       "reports_with_supported_stock_rows": 2,
       "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
