@@ -1,14 +1,24 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T01:31:07+00:00",
+  "generated_at": "2026-12-19T01:22:46+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "lookback_days": 45,
-    "recent_count": 87,
+    "recent_count": 88,
     "recent": [
+      {
+        "ticker": "TLN",
+        "member": "Thomas H. Kean",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-10",
+        "disclosed_at": "2026-12-17",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+      },
       {
         "ticker": "APP",
         "member": "Gilbert Cisneros",
@@ -298,16 +308,6 @@
         "traded_at": "2026-11-20",
         "disclosed_at": "2026-12-15",
         "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "IBM",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
       }
     ],
     "most_traded": [
@@ -369,6 +369,12 @@
         "ticker": "PFE",
         "trades": 2,
         "buys": 2,
+        "sells": 0
+      },
+      {
+        "ticker": "TLN",
+        "trades": 1,
+        "buys": 1,
         "sells": 0
       },
       {
@@ -484,12 +490,6 @@
         "trades": 1,
         "buys": 0,
         "sells": 1
-      },
-      {
-        "ticker": "ENPH",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
       }
     ],
     "top_members": [
@@ -524,9 +524,22 @@
         "buys": 1,
         "sells": 1,
         "buy_bias": 0.5
+      },
+      {
+        "member": "Thomas H. Kean",
+        "chamber": "House",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "buy_bias": 1.0
       }
     ],
     "by_ticker": {
+      "TLN": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
       "APP": {
         "trades": 1,
         "buys": 1,
@@ -896,13 +909,12 @@
     "source_coverage": {
       "House": "official_public_PTR_PDF_sample",
       "Senate": "unavailable",
-      "reports_in_window": 70,
+      "reports_in_window": 71,
       "reports_attempted": 20,
-      "reports_with_supported_stock_rows": 4,
+      "reports_with_supported_stock_rows": 5,
       "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
     },
     "source_errors": [
-      "no_supported_stock_rows",
       "no_supported_stock_rows",
       "no_supported_stock_rows",
       "no_supported_stock_rows",
@@ -921,5 +933,5 @@
     ],
     "disclaimer": "Congressional financial disclosures (public record). Informational only, not investment advice."
   },
-  "notes": "Partial House-only sample: 4/20 reports contained supported stock rows; Senate/scanned or unsupported rows excluded. Amendments may repeat transactions."
+  "notes": "Partial House-only sample: 5/20 reports contained supported stock rows; Senate/scanned or unsupported rows excluded. Amendments may repeat transactions."
 }
