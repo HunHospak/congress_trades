@@ -1,8 +1,8 @@
-Congress trades — last 45d (2026-12-19)
+Congress trades — last 45d (2026-12-22)
 Most-traded by members:
-  NVDA  6 trades  (3B/3S)
-  ANET  2 trades  (0B/2S)
-  BE  2 trades  (1B/1S)
-  MRVL  2 trades  (1B/1S)
-  DSGX  2 trades  (2B/0S)
+  NVDA  4 trades  (1B/3S)
+  DELL  2 trades  (2B/0S)
+  ETN  2 trades  (1B/1S)
+  PANW  2 trades  (1B/1S)
+  VRT  2 trades  (1B/1S)
 Public disclosures · not investment advice · arkenlabs.eu

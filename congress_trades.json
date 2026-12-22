@@ -1,14 +1,214 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T01:22:46+00:00",
+  "generated_at": "2026-12-22T03:21:32+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-22",
     "lookback_days": 45,
-    "recent_count": 88,
+    "recent_count": 94,
     "recent": [
+      {
+        "ticker": "AAPL",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "AMAT",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "ADSK",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "BKR",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "BKNG",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "AVGO",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "CAT",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "CEG",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "DHR",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "DECK",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "DELL",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "ETN",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "EVRG",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "GEV",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "MPC",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "NKE",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "NVDA",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "PANW",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "VRT",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
+      {
+        "ticker": "VMRK",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-18",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf"
+      },
       {
         "ticker": "TLN",
         "member": "Thomas H. Kean",
@@ -108,214 +308,38 @@
         "traded_at": "2026-11-17",
         "disclosed_at": "2026-12-15",
         "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "CECO",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-11-12",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "CF",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "CHGCF",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-13",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "CSCO",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "COHR",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "COIN",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "CMCSA",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "COMP",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-01",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "COST",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-09",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "CRWD",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "CYTK",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-01",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "DELL",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "DB",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-17",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "ETN",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-01",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "ENPH",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-12",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "FDS",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "FIS",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "FOXA",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "GIS",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "buy",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
-      },
-      {
-        "ticker": "PODD",
-        "member": "Gilbert Cisneros",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-20",
-        "disclosed_at": "2026-12-15",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
       }
     ],
     "most_traded": [
       {
         "ticker": "NVDA",
-        "trades": 6,
-        "buys": 3,
+        "trades": 4,
+        "buys": 1,
         "sells": 3
+      },
+      {
+        "ticker": "DELL",
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      {
+        "ticker": "ETN",
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      {
+        "ticker": "PANW",
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      {
+        "ticker": "VRT",
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
       },
       {
         "ticker": "ANET",
@@ -325,12 +349,6 @@
       },
       {
         "ticker": "BE",
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
-      },
-      {
-        "ticker": "MRVL",
         "trades": 2,
         "buys": 1,
         "sells": 1
@@ -348,28 +366,94 @@
         "sells": 2
       },
       {
-        "ticker": "MSFT",
-        "trades": 2,
-        "buys": 1,
+        "ticker": "AAPL",
+        "trades": 1,
+        "buys": 0,
         "sells": 1
       },
       {
-        "ticker": "GEHC",
-        "trades": 2,
-        "buys": 2,
+        "ticker": "AMAT",
+        "trades": 1,
+        "buys": 1,
         "sells": 0
       },
       {
-        "ticker": "META",
-        "trades": 2,
-        "buys": 2,
+        "ticker": "ADSK",
+        "trades": 1,
+        "buys": 1,
         "sells": 0
       },
       {
-        "ticker": "PFE",
-        "trades": 2,
-        "buys": 2,
+        "ticker": "BKR",
+        "trades": 1,
+        "buys": 1,
         "sells": 0
+      },
+      {
+        "ticker": "BKNG",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      {
+        "ticker": "AVGO",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      {
+        "ticker": "CAT",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      {
+        "ticker": "CEG",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      {
+        "ticker": "DHR",
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      {
+        "ticker": "DECK",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      {
+        "ticker": "EVRG",
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      {
+        "ticker": "GEV",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      {
+        "ticker": "MPC",
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      {
+        "ticker": "NKE",
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      {
+        "ticker": "VMRK",
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
       },
       {
         "ticker": "TLN",
@@ -406,90 +490,6 @@
         "trades": 1,
         "buys": 1,
         "sells": 0
-      },
-      {
-        "ticker": "CECO",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "CF",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "CHGCF",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "CSCO",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "COHR",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "COIN",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "CMCSA",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "COMP",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "COST",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "CRWD",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "CYTK",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "DELL",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "DB",
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      {
-        "ticker": "ETN",
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
       }
     ],
     "top_members": [
@@ -502,12 +502,12 @@
         "buy_bias": 0.54
       },
       {
-        "member": "Maria Elvira Salazar",
+        "member": "Dan Newhouse",
         "chamber": "House",
-        "trades": 14,
+        "trades": 20,
         "buys": 13,
-        "sells": 1,
-        "buy_bias": 0.93
+        "sells": 7,
+        "buy_bias": 0.65
       },
       {
         "member": "Josh Gottheimer",
@@ -535,6 +535,106 @@
       }
     ],
     "by_ticker": {
+      "AAPL": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "AMAT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ADSK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BKR": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BKNG": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "AVGO": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CAT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CEG": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DHR": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "DECK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DELL": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "ETN": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "EVRG": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "GEV": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "MPC": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "NKE": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "NVDA": {
+        "trades": 4,
+        "buys": 1,
+        "sells": 3
+      },
+      "PANW": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "VRT": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "VMRK": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
       "TLN": {
         "trades": 1,
         "buys": 1,
@@ -630,20 +730,10 @@
         "buys": 1,
         "sells": 0
       },
-      "DELL": {
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
       "DB": {
         "trades": 1,
         "buys": 1,
         "sells": 0
-      },
-      "ETN": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
       },
       "ENPH": {
         "trades": 1,
@@ -701,8 +791,8 @@
         "sells": 1
       },
       "MRVL": {
-        "trades": 2,
-        "buys": 1,
+        "trades": 1,
+        "buys": 0,
         "sells": 1
       },
       "MRNA": {
@@ -744,11 +834,6 @@
         "trades": 1,
         "buys": 1,
         "sells": 0
-      },
-      "NVDA": {
-        "trades": 6,
-        "buys": 3,
-        "sells": 3
       },
       "OKTA": {
         "trades": 1,
@@ -830,11 +915,6 @@
         "buys": 0,
         "sells": 1
       },
-      "VRT": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
       "WFC": {
         "trades": 1,
         "buys": 0,
@@ -861,49 +941,14 @@
         "sells": 0
       },
       "MSFT": {
-        "trades": 2,
-        "buys": 1,
-        "sells": 1
-      },
-      "PANW": {
         "trades": 1,
-        "buys": 1,
-        "sells": 0
+        "buys": 0,
+        "sells": 1
       },
       "WMB": {
         "trades": 1,
         "buys": 0,
         "sells": 1
-      },
-      "BEP": {
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
-      },
-      "GLW": {
-        "trades": 1,
-        "buys": 0,
-        "sells": 1
-      },
-      "GEHC": {
-        "trades": 2,
-        "buys": 2,
-        "sells": 0
-      },
-      "META": {
-        "trades": 2,
-        "buys": 2,
-        "sells": 0
-      },
-      "PFE": {
-        "trades": 2,
-        "buys": 2,
-        "sells": 0
-      },
-      "GWW": {
-        "trades": 1,
-        "buys": 1,
-        "sells": 0
       }
     },
     "source_coverage": {
