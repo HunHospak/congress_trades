@@ -1,0 +1,3531 @@
+{
+  "service": "congress_trades",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-24T02:42:25+00:00",
+  "status": "partial",
+  "ttl_hours": 48,
+  "data": {
+    "as_of": "2026-12-24",
+    "lookback_days": 45,
+    "recent_count": 3073,
+    "recent": [
+      {
+        "ticker": "CVX",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-17",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "KO",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-17",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "COST",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-17",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "CSX",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-30",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "CSX",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-17",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "CMI",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-17",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "CMI",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-14",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "ETN",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "ETN",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-30",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "XOM",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "HD",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-27",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "INTC",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-27",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "INTC",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "JPM",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "JPM",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-14",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "LOW",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "OGE",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-30",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "OGE",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-17",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "OKE",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "ORLY",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-17",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "PSX",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "PWR",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-14",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "ROK",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-12-14",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "ROK",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "ROK",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-11-27",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "STX",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-30",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "STX",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-15",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "TXN",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-27",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "TXN",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-11",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      },
+      {
+        "ticker": "TJX",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "side": "sell",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-27",
+        "disclosed_at": "2026-12-22",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+      }
+    ],
+    "most_traded": [
+      {
+        "ticker": "NVDA",
+        "trades": 52,
+        "buys": 21,
+        "sells": 31
+      },
+      {
+        "ticker": "AMZN",
+        "trades": 47,
+        "buys": 31,
+        "sells": 16
+      },
+      {
+        "ticker": "GOOGL",
+        "trades": 45,
+        "buys": 22,
+        "sells": 23
+      },
+      {
+        "ticker": "AAPL",
+        "trades": 40,
+        "buys": 25,
+        "sells": 15
+      },
+      {
+        "ticker": "JPM",
+        "trades": 38,
+        "buys": 15,
+        "sells": 23
+      },
+      {
+        "ticker": "MSFT",
+        "trades": 34,
+        "buys": 23,
+        "sells": 11
+      },
+      {
+        "ticker": "XOM",
+        "trades": 31,
+        "buys": 12,
+        "sells": 19
+      },
+      {
+        "ticker": "META",
+        "trades": 31,
+        "buys": 15,
+        "sells": 16
+      },
+      {
+        "ticker": "UNH",
+        "trades": 30,
+        "buys": 17,
+        "sells": 13
+      },
+      {
+        "ticker": "BKNG",
+        "trades": 29,
+        "buys": 16,
+        "sells": 13
+      },
+      {
+        "ticker": "DIS",
+        "trades": 28,
+        "buys": 13,
+        "sells": 15
+      },
+      {
+        "ticker": "GOOG",
+        "trades": 27,
+        "buys": 16,
+        "sells": 11
+      },
+      {
+        "ticker": "MU",
+        "trades": 25,
+        "buys": 11,
+        "sells": 14
+      },
+      {
+        "ticker": "AVGO",
+        "trades": 24,
+        "buys": 14,
+        "sells": 10
+      },
+      {
+        "ticker": "LRCX",
+        "trades": 23,
+        "buys": 12,
+        "sells": 11
+      },
+      {
+        "ticker": "CSCO",
+        "trades": 22,
+        "buys": 10,
+        "sells": 12
+      },
+      {
+        "ticker": "AMAT",
+        "trades": 21,
+        "buys": 11,
+        "sells": 10
+      },
+      {
+        "ticker": "UBER",
+        "trades": 21,
+        "buys": 12,
+        "sells": 9
+      },
+      {
+        "ticker": "BRK.B",
+        "trades": 20,
+        "buys": 9,
+        "sells": 11
+      },
+      {
+        "ticker": "CEG",
+        "trades": 20,
+        "buys": 12,
+        "sells": 8
+      },
+      {
+        "ticker": "WFC",
+        "trades": 20,
+        "buys": 7,
+        "sells": 13
+      },
+      {
+        "ticker": "GE",
+        "trades": 19,
+        "buys": 3,
+        "sells": 16
+      },
+      {
+        "ticker": "INTC",
+        "trades": 18,
+        "buys": 8,
+        "sells": 10
+      },
+      {
+        "ticker": "NFLX",
+        "trades": 18,
+        "buys": 10,
+        "sells": 8
+      },
+      {
+        "ticker": "PANW",
+        "trades": 18,
+        "buys": 10,
+        "sells": 8
+      },
+      {
+        "ticker": "AMD",
+        "trades": 17,
+        "buys": 14,
+        "sells": 3
+      },
+      {
+        "ticker": "CMCSA",
+        "trades": 17,
+        "buys": 8,
+        "sells": 9
+      },
+      {
+        "ticker": "ANET",
+        "trades": 16,
+        "buys": 9,
+        "sells": 7
+      },
+      {
+        "ticker": "BA",
+        "trades": 16,
+        "buys": 14,
+        "sells": 2
+      },
+      {
+        "ticker": "TSM",
+        "trades": 16,
+        "buys": 10,
+        "sells": 6
+      }
+    ],
+    "top_members": [
+      {
+        "member": "Lucia Kay Ms McBath",
+        "chamber": "House",
+        "trades": 2912,
+        "buys": 1696,
+        "sells": 1216,
+        "buy_bias": 0.58
+      },
+      {
+        "member": "Gilbert Cisneros",
+        "chamber": "House",
+        "trades": 69,
+        "buys": 37,
+        "sells": 32,
+        "buy_bias": 0.54
+      },
+      {
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "trades": 38,
+        "buys": 0,
+        "sells": 38,
+        "buy_bias": 0.0
+      },
+      {
+        "member": "Jared Moskowitz",
+        "chamber": "House",
+        "trades": 31,
+        "buys": 22,
+        "sells": 9,
+        "buy_bias": 0.71
+      },
+      {
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "trades": 20,
+        "buys": 13,
+        "sells": 7,
+        "buy_bias": 0.65
+      },
+      {
+        "member": "Josh Gottheimer",
+        "chamber": "House",
+        "trades": 2,
+        "buys": 0,
+        "sells": 2,
+        "buy_bias": 0.0
+      },
+      {
+        "member": "Thomas H. Kean",
+        "chamber": "House",
+        "trades": 1,
+        "buys": 1,
+        "sells": 0,
+        "buy_bias": 1.0
+      }
+    ],
+    "by_ticker": {
+      "CVX": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "KO": {
+        "trades": 9,
+        "buys": 5,
+        "sells": 4
+      },
+      "COST": {
+        "trades": 10,
+        "buys": 4,
+        "sells": 6
+      },
+      "CSX": {
+        "trades": 4,
+        "buys": 1,
+        "sells": 3
+      },
+      "CMI": {
+        "trades": 7,
+        "buys": 3,
+        "sells": 4
+      },
+      "ETN": {
+        "trades": 10,
+        "buys": 4,
+        "sells": 6
+      },
+      "XOM": {
+        "trades": 31,
+        "buys": 12,
+        "sells": 19
+      },
+      "HD": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "INTC": {
+        "trades": 18,
+        "buys": 8,
+        "sells": 10
+      },
+      "JPM": {
+        "trades": 38,
+        "buys": 15,
+        "sells": 23
+      },
+      "LOW": {
+        "trades": 8,
+        "buys": 7,
+        "sells": 1
+      },
+      "OGE": {
+        "trades": 2,
+        "buys": 0,
+        "sells": 2
+      },
+      "OKE": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "ORLY": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "PSX": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "PWR": {
+        "trades": 13,
+        "buys": 3,
+        "sells": 10
+      },
+      "ROK": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "STX": {
+        "trades": 10,
+        "buys": 7,
+        "sells": 3
+      },
+      "TXN": {
+        "trades": 4,
+        "buys": 1,
+        "sells": 3
+      },
+      "TJX": {
+        "trades": 9,
+        "buys": 3,
+        "sells": 6
+      },
+      "V": {
+        "trades": 14,
+        "buys": 9,
+        "sells": 5
+      },
+      "WMT": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "WELL": {
+        "trades": 10,
+        "buys": 5,
+        "sells": 5
+      },
+      "WMB": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "MMM": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "AOS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ABT": {
+        "trades": 6,
+        "buys": 5,
+        "sells": 1
+      },
+      "ABBV": {
+        "trades": 6,
+        "buys": 5,
+        "sells": 1
+      },
+      "ANF": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "ACN": {
+        "trades": 13,
+        "buys": 8,
+        "sells": 5
+      },
+      "ATVI": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "AYI": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "ADBE": {
+        "trades": 12,
+        "buys": 7,
+        "sells": 5
+      },
+      "AMD": {
+        "trades": 17,
+        "buys": 14,
+        "sells": 3
+      },
+      "AMG": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "AFRM": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "AFL": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "A": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "AGNC": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "ABNB": {
+        "trades": 8,
+        "buys": 4,
+        "sells": 4
+      },
+      "EADSY": {
+        "trades": 7,
+        "buys": 3,
+        "sells": 4
+      },
+      "ALB": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "BABAF": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "ALSN": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "ALNY": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "GOOGL": {
+        "trades": 45,
+        "buys": 22,
+        "sells": 23
+      },
+      "GOOG": {
+        "trades": 27,
+        "buys": 16,
+        "sells": 11
+      },
+      "MO": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "AMZN": {
+        "trades": 47,
+        "buys": 31,
+        "sells": 16
+      },
+      "AFCL": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "AMCR": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "DOX": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "AS": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "AEO": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "AEP": {
+        "trades": 4,
+        "buys": 4,
+        "sells": 0
+      },
+      "AXP": {
+        "trades": 9,
+        "buys": 5,
+        "sells": 4
+      },
+      "AMT": {
+        "trades": 13,
+        "buys": 7,
+        "sells": 6
+      },
+      "AWK": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "AME": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "AMGN": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "APH": {
+        "trades": 10,
+        "buys": 3,
+        "sells": 7
+      },
+      "ADI": {
+        "trades": 14,
+        "buys": 8,
+        "sells": 6
+      },
+      "NLY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ANSS": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "AR": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "ANTM": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "ANT": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "APG": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "APO": {
+        "trades": 12,
+        "buys": 6,
+        "sells": 6
+      },
+      "AAPL": {
+        "trades": 40,
+        "buys": 25,
+        "sells": 15
+      },
+      "AMAT": {
+        "trades": 21,
+        "buys": 11,
+        "sells": 10
+      },
+      "APP": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "ARES": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "ANET": {
+        "trades": 16,
+        "buys": 9,
+        "sells": 7
+      },
+      "AJG": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "ASML": {
+        "trades": 8,
+        "buys": 3,
+        "sells": 5
+      },
+      "AZPN": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ALAB": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "AZN": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "T": {
+        "trades": 8,
+        "buys": 6,
+        "sells": 2
+      },
+      "ATI": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "ADSK": {
+        "trades": 7,
+        "buys": 4,
+        "sells": 3
+      },
+      "ADP": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "AZO": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "BHGE": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BAC": {
+        "trades": 14,
+        "buys": 7,
+        "sells": 7
+      },
+      "BAX": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "BAYRY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BDX": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "BRK.A": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BRK.B": {
+        "trades": 20,
+        "buys": 9,
+        "sells": 11
+      },
+      "BIIB": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "BMRN": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BNTX": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "BJ": {
+        "trades": 4,
+        "buys": 1,
+        "sells": 3
+      },
+      "BLK": {
+        "trades": 9,
+        "buys": 4,
+        "sells": 5
+      },
+      "BX": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "XYZ": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BE": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "BA": {
+        "trades": 16,
+        "buys": 14,
+        "sells": 2
+      },
+      "BKNG": {
+        "trades": 29,
+        "buys": 16,
+        "sells": 13
+      },
+      "BSX": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "EAT": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "BMY": {
+        "trades": 15,
+        "buys": 7,
+        "sells": 8
+      },
+      "BTI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "AVGO": {
+        "trades": 24,
+        "buys": 14,
+        "sells": 10
+      },
+      "BRO": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "BF.A": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BF.B": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "BRKR": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BLDR": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "BYDDY": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "CHRW": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "CBT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CDNS": {
+        "trades": 7,
+        "buys": 3,
+        "sells": 4
+      },
+      "CZR": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "CPT": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "CNQ": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "CGEMY": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "COF": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "CPRI": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "CAH": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "CCL": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CRS": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "CVNA": {
+        "trades": 4,
+        "buys": 1,
+        "sells": 3
+      },
+      "CAT": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "CAVA": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CBRE": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "CDW": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "CLS": {
+        "trades": 10,
+        "buys": 5,
+        "sells": 5
+      },
+      "CELH": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "COR": {
+        "trades": 9,
+        "buys": 4,
+        "sells": 5
+      },
+      "CVE": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "CNC": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "CBRS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CF": {
+        "trades": 5,
+        "buys": 0,
+        "sells": 5
+      },
+      "SCHW": {
+        "trades": 6,
+        "buys": 5,
+        "sells": 1
+      },
+      "CMG": {
+        "trades": 4,
+        "buys": 4,
+        "sells": 0
+      },
+      "CB": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CIEN": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "CTAS": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "CSCO": {
+        "trades": 22,
+        "buys": 10,
+        "sells": 12
+      },
+      "C": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "CLX": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "NET": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "CME": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "CMS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CCEP": {
+        "trades": 4,
+        "buys": 1,
+        "sells": 3
+      },
+      "CDE": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CTSH": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "COHR": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "COIN": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "CL": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CMCSA": {
+        "trades": 17,
+        "buys": 8,
+        "sells": 9
+      },
+      "FIX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "COMP": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "CAG": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "COP": {
+        "trades": 8,
+        "buys": 6,
+        "sells": 2
+      },
+      "STZ": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CEG": {
+        "trades": 20,
+        "buys": 12,
+        "sells": 8
+      },
+      "CNSWY": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "CNSWF": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "CPRT": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "CRWV": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "GLW": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "CPAY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CTVA": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "CRH": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "CROX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CRWD": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "CCI": {
+        "trades": 8,
+        "buys": 3,
+        "sells": 5
+      },
+      "CCK": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "CFR": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "CVBF": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "CVS": {
+        "trades": 10,
+        "buys": 6,
+        "sells": 4
+      },
+      "DHR": {
+        "trades": 12,
+        "buys": 7,
+        "sells": 5
+      },
+      "DDOG": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DAVE": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SRE": {
+        "trades": 7,
+        "buys": 1,
+        "sells": 6
+      },
+      "DE": {
+        "trades": 12,
+        "buys": 6,
+        "sells": 6
+      },
+      "DELL": {
+        "trades": 9,
+        "buys": 6,
+        "sells": 3
+      },
+      "DAL": {
+        "trades": 10,
+        "buys": 4,
+        "sells": 6
+      },
+      "DHLGY": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "DXCM": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "DEO": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "FANG": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "DKS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DG": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "DLTR": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "D": {
+        "trades": 9,
+        "buys": 6,
+        "sells": 3
+      },
+      "DPZ": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DASH": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DOV": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DOW": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DKNG": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "DUK": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "DD": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "EWBC": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "EBAY": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "ECHO": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SATSV": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "EIX": {
+        "trades": 6,
+        "buys": 2,
+        "sells": 4
+      },
+      "EW": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "ELAN": {
+        "trades": 9,
+        "buys": 4,
+        "sells": 5
+      },
+      "ESTC": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "ELV": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "LLY": {
+        "trades": 15,
+        "buys": 10,
+        "sells": 5
+      },
+      "EMR": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "ENPH": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "EOG": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "EFX": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "EQIX": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "EQNR": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "ESLOY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "EL": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "EVRG": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "ES": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "EXAS": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "EXC": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "EXLS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "EXPE": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "EXPD": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "EXR": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "FN": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "FDX": {
+        "trades": 8,
+        "buys": 4,
+        "sells": 4
+      },
+      "FDXF": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "FERG": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "FNF": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "FQVLF": {
+        "trades": 8,
+        "buys": 4,
+        "sells": 4
+      },
+      "FSLR": {
+        "trades": 9,
+        "buys": 4,
+        "sells": 5
+      },
+      "FE": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "FISV": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "FIVE": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "FLEX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "F": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "FPS": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "FTNT": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "FOXA": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "FCX": {
+        "trades": 9,
+        "buys": 4,
+        "sells": 5
+      },
+      "FSNUY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "FTAI": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "IT": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "GE": {
+        "trades": 19,
+        "buys": 3,
+        "sells": 16
+      },
+      "GEHC": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "GEV": {
+        "trades": 13,
+        "buys": 2,
+        "sells": 11
+      },
+      "GEN": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "GD": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "GE.V": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "GIS": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "GM": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "G": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "GILD": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "GLNCY": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "GPN": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "GFS": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "GDDY": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "GS": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "GPGI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "GVA": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "GSK": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "HRB": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "HLN": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "HCA": {
+        "trades": 11,
+        "buys": 7,
+        "sells": 4
+      },
+      "DOC": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "HEI.A": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "HSIC": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "HES": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "HPE": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "HLT": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "HON": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "HWM": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "HUBS": {
+        "trades": 2,
+        "buys": 0,
+        "sells": 2
+      },
+      "HUM": {
+        "trades": 7,
+        "buys": 4,
+        "sells": 3
+      },
+      "IAG": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "IDXX": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "ILMN": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "IMO": {
+        "trades": 11,
+        "buys": 5,
+        "sells": 6
+      },
+      "IR": {
+        "trades": 13,
+        "buys": 7,
+        "sells": 6
+      },
+      "INSM": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "IBKR": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "ICE": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "IBM": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "IPG": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "INTU": {
+        "trades": 12,
+        "buys": 4,
+        "sells": 8
+      },
+      "ISRG": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "IVZ": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "INVH": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "IQV": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "IRM": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "JHX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "JNJ": {
+        "trades": 10,
+        "buys": 5,
+        "sells": 5
+      },
+      "JCI": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "KBR": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "KVUE": {
+        "trades": 9,
+        "buys": 5,
+        "sells": 4
+      },
+      "KDP": {
+        "trades": 9,
+        "buys": 9,
+        "sells": 0
+      },
+      "KEY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "KEYS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "KMB": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "KXIAY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "KKR": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "KLAC": {
+        "trades": 14,
+        "buys": 7,
+        "sells": 7
+      },
+      "KNX": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "KOS": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "KR": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "LHX": {
+        "trades": 7,
+        "buys": 4,
+        "sells": 3
+      },
+      "LH": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "LRCX": {
+        "trades": 23,
+        "buys": 12,
+        "sells": 11
+      },
+      "LAMR": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "LW": {
+        "trades": 4,
+        "buys": 1,
+        "sells": 3
+      },
+      "LEG": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "LDOS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "LEN": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "LEVI": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "LIN": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "LAD": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "LMT": {
+        "trades": 9,
+        "buys": 4,
+        "sells": 5
+      },
+      "LPLA": {
+        "trades": 14,
+        "buys": 7,
+        "sells": 7
+      },
+      "LULU": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "LITE": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "LVMHF": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "LVMUY": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "LYFT": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "LYB": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "MTB": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "MTSI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "MAR": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "MMC": {
+        "trades": 7,
+        "buys": 7,
+        "sells": 0
+      },
+      "MRSH": {
+        "trades": 2,
+        "buys": 0,
+        "sells": 2
+      },
+      "MLM": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "MRVL": {
+        "trades": 15,
+        "buys": 5,
+        "sells": 10
+      },
+      "MASI": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "MA": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "MTCH": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "MMS": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "MKC": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "MCD": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "MCK": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "MDLN": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "MDT": {
+        "trades": 14,
+        "buys": 6,
+        "sells": 8
+      },
+      "MELI": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "MRK": {
+        "trades": 13,
+        "buys": 8,
+        "sells": 5
+      },
+      "FB": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "META": {
+        "trades": 31,
+        "buys": 15,
+        "sells": 16
+      },
+      "MTD": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "MU": {
+        "trades": 25,
+        "buys": 11,
+        "sells": 14
+      },
+      "MSFT": {
+        "trades": 34,
+        "buys": 23,
+        "sells": 11
+      },
+      "MRNA": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "MHK": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "MDLZ": {
+        "trades": 10,
+        "buys": 6,
+        "sells": 4
+      },
+      "MPWR": {
+        "trades": 4,
+        "buys": 4,
+        "sells": 0
+      },
+      "MNST": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "MCO": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "MS": {
+        "trades": 10,
+        "buys": 5,
+        "sells": 5
+      },
+      "MOS": {
+        "trades": 8,
+        "buys": 6,
+        "sells": 2
+      },
+      "MSI": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "MSCI": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "MUSA": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "NTRA": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "NGG": {
+        "trades": 7,
+        "buys": 4,
+        "sells": 3
+      },
+      "NFLX": {
+        "trades": 18,
+        "buys": 10,
+        "sells": 8
+      },
+      "NEM": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "NEE": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "NXT": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "NKE": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "NSC": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "NTRS": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "NOC": {
+        "trades": 10,
+        "buys": 5,
+        "sells": 5
+      },
+      "NLOK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "NVO": {
+        "trades": 8,
+        "buys": 4,
+        "sells": 4
+      },
+      "NRG": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "NUE": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "NTR": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "NVDA": {
+        "trades": 52,
+        "buys": 21,
+        "sells": 31
+      },
+      "NXPI": {
+        "trades": 6,
+        "buys": 2,
+        "sells": 4
+      },
+      "OXY": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "OKTA": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "OMC": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "ON": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "OTEX": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "ORCL": {
+        "trades": 15,
+        "buys": 9,
+        "sells": 6
+      },
+      "OSK": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "OVV": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "PCAR": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "PCG": {
+        "trades": 10,
+        "buys": 4,
+        "sells": 6
+      },
+      "PLTR": {
+        "trades": 6,
+        "buys": 5,
+        "sells": 1
+      },
+      "PANW": {
+        "trades": 18,
+        "buys": 10,
+        "sells": 8
+      },
+      "PH": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "PAYX": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "PAYC": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "PYPL": {
+        "trades": 12,
+        "buys": 8,
+        "sells": 4
+      },
+      "PDD": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "PTON": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "PNR": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "PEP": {
+        "trades": 12,
+        "buys": 6,
+        "sells": 6
+      },
+      "PRNDY": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "PFE": {
+        "trades": 12,
+        "buys": 7,
+        "sells": 5
+      },
+      "PM": {
+        "trades": 15,
+        "buys": 11,
+        "sells": 4
+      },
+      "PNFP": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "PXD": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "PNC": {
+        "trades": 9,
+        "buys": 5,
+        "sells": 4
+      },
+      "POR": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "PPL": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "PG": {
+        "trades": 8,
+        "buys": 7,
+        "sells": 1
+      },
+      "PGR": {
+        "trades": 9,
+        "buys": 5,
+        "sells": 4
+      },
+      "PLD": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "PHM": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "PVH": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "QCOM": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "RDN": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "RMBS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "RJF": {
+        "trades": 3,
+        "buys": 1,
+        "sells": 2
+      },
+      "RTN": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "O": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "RBGLY": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "RDDT": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "RRX": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "REGN": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "RSG": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "RVMD": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "RH": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "RIVN": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "HOOD": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "RBLX": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "RHHBY": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "RKT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ROIV": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ROKU": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "ROL": {
+        "trades": 7,
+        "buys": 4,
+        "sells": 3
+      },
+      "RYCEY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ROP": {
+        "trades": 2,
+        "buys": 0,
+        "sells": 2
+      },
+      "ROST": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "RTX": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "RUSHA": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SPGI": {
+        "trades": 5,
+        "buys": 4,
+        "sells": 1
+      },
+      "CRM": {
+        "trades": 11,
+        "buys": 8,
+        "sells": 3
+      },
+      "IOT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SNDK": {
+        "trades": 6,
+        "buys": 4,
+        "sells": 2
+      },
+      "SANM": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SNY": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "SAP": {
+        "trades": 6,
+        "buys": 2,
+        "sells": 4
+      },
+      "SBAC": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "SE": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "NOW": {
+        "trades": 11,
+        "buys": 6,
+        "sells": 5
+      },
+      "SN": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "SHEL": {
+        "trades": 13,
+        "buys": 8,
+        "sells": 5
+      },
+      "SHW": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "SHOP": {
+        "trades": 6,
+        "buys": 2,
+        "sells": 4
+      },
+      "SIEGY": {
+        "trades": 7,
+        "buys": 5,
+        "sells": 2
+      },
+      "SPGS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SPG": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "SKHY": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "SWKS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SNAP": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "SNOW": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "SO": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "SPCX": {
+        "trades": 9,
+        "buys": 7,
+        "sells": 2
+      },
+      "SPB": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "SPR": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "SPOT": {
+        "trades": 9,
+        "buys": 4,
+        "sells": 5
+      },
+      "SFM": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "SSNC": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "SWK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SBUX": {
+        "trades": 4,
+        "buys": 4,
+        "sells": 0
+      },
+      "STT": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "STLD": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "STRL": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SYK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SG": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SNPS": {
+        "trades": 13,
+        "buys": 8,
+        "sells": 5
+      },
+      "SYY": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "TSM": {
+        "trades": 16,
+        "buys": 10,
+        "sells": 6
+      },
+      "TPR": {
+        "trades": 6,
+        "buys": 2,
+        "sells": 4
+      },
+      "TRGP": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "TGT": {
+        "trades": 4,
+        "buys": 4,
+        "sells": 0
+      },
+      "SNX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "TEL": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "TDY": {
+        "trades": 2,
+        "buys": 0,
+        "sells": 2
+      },
+      "TER": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "TSLA": {
+        "trades": 15,
+        "buys": 13,
+        "sells": 2
+      },
+      "TXT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "AES": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "BK": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "BNY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CI": {
+        "trades": 10,
+        "buys": 5,
+        "sells": 5
+      },
+      "COO": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "HIG": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "SJM": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "TRV": {
+        "trades": 13,
+        "buys": 8,
+        "sells": 5
+      },
+      "TMO": {
+        "trades": 8,
+        "buys": 6,
+        "sells": 2
+      },
+      "TMUS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "TOST": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "TOL": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "BLD": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "TT": {
+        "trades": 9,
+        "buys": 6,
+        "sells": 3
+      },
+      "TDG": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "TRU": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "TVTX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "TFC": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "TWLO": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "TYL": {
+        "trades": 9,
+        "buys": 5,
+        "sells": 4
+      },
+      "TSN": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "USB": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "UBER": {
+        "trades": 21,
+        "buys": 12,
+        "sells": 9
+      },
+      "UCBJY": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "UGI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "ULTA": {
+        "trades": 5,
+        "buys": 2,
+        "sells": 3
+      },
+      "UL": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "UNP": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "UAL": {
+        "trades": 4,
+        "buys": 3,
+        "sells": 1
+      },
+      "UPS": {
+        "trades": 13,
+        "buys": 11,
+        "sells": 2
+      },
+      "URI": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "UTX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "UNH": {
+        "trades": 30,
+        "buys": 17,
+        "sells": 13
+      },
+      "U": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "USFD": {
+        "trades": 8,
+        "buys": 3,
+        "sells": 5
+      },
+      "PCVX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "VEEV": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "VTR": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "VRSN": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "VRSK": {
+        "trades": 8,
+        "buys": 6,
+        "sells": 2
+      },
+      "VZ": {
+        "trades": 14,
+        "buys": 6,
+        "sells": 8
+      },
+      "VRTX": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "VRT": {
+        "trades": 7,
+        "buys": 1,
+        "sells": 6
+      },
+      "VTRS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "VICI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "VSCO": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "VSXY": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "VIK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "VST": {
+        "trades": 6,
+        "buys": 3,
+        "sells": 3
+      },
+      "VMC": {
+        "trades": 12,
+        "buys": 6,
+        "sells": 6
+      },
+      "VYLR": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "WBA": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "DIS": {
+        "trades": 28,
+        "buys": 13,
+        "sells": 15
+      },
+      "WBD": {
+        "trades": 8,
+        "buys": 3,
+        "sells": 5
+      },
+      "WMG": {
+        "trades": 2,
+        "buys": 0,
+        "sells": 2
+      },
+      "WCN": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "WSO": {
+        "trades": 5,
+        "buys": 3,
+        "sells": 2
+      },
+      "WFC": {
+        "trades": 20,
+        "buys": 7,
+        "sells": 13
+      },
+      "WERN": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "WST": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "WDC": {
+        "trades": 16,
+        "buys": 13,
+        "sells": 3
+      },
+      "WAB": {
+        "trades": 11,
+        "buys": 8,
+        "sells": 3
+      },
+      "WHR": {
+        "trades": 3,
+        "buys": 2,
+        "sells": 1
+      },
+      "WTW": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "WSC": {
+        "trades": 4,
+        "buys": 2,
+        "sells": 2
+      },
+      "WING": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "XEL": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "YUM": {
+        "trades": 8,
+        "buys": 5,
+        "sells": 3
+      },
+      "ZBRA": {
+        "trades": 2,
+        "buys": 1,
+        "sells": 1
+      },
+      "ZTS": {
+        "trades": 7,
+        "buys": 4,
+        "sells": 3
+      },
+      "CASY": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "HONA": {
+        "trades": 3,
+        "buys": 0,
+        "sells": 3
+      },
+      "LUMN": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "SEIC": {
+        "trades": 3,
+        "buys": 3,
+        "sells": 0
+      },
+      "BKR": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DECK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "MPC": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "VMRK": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "TLN": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "AZTA": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BNS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "BOOT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "KMX": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CECO": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "CHGCF": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "CYTK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DB": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "FDS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "FIS": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "PODD": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "IP": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "FINMF": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "MOG.A": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "MRAAF": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "NHI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "NEO": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "NWS": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "NVS": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "PBT": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "RVTY": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "SHAK": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "SKYD": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "TTWO": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "DSGX": {
+        "trades": 2,
+        "buys": 2,
+        "sells": 0
+      },
+      "UFPI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "UTZ": {
+        "trades": 2,
+        "buys": 0,
+        "sells": 2
+      },
+      "VLTO": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "WDAY": {
+        "trades": 1,
+        "buys": 0,
+        "sells": 1
+      },
+      "WUXIF": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      },
+      "YETI": {
+        "trades": 1,
+        "buys": 1,
+        "sells": 0
+      }
+    },
+    "source_coverage": {
+      "House": "official_public_PTR_PDF_sample",
+      "Senate": "unavailable",
+      "reports_in_window": 75,
+      "reports_attempted": 20,
+      "reports_with_supported_stock_rows": 7,
+      "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
+    },
+    "source_errors": [
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows",
+      "no_supported_stock_rows"
+    ],
+    "disclaimer": "Congressional financial disclosures (public record). Informational only, not investment advice."
+  },
+  "notes": "Partial House-only sample: 7/20 reports contained supported stock rows; Senate/scanned or unsupported rows excluded. Amendments may repeat transactions."
+}

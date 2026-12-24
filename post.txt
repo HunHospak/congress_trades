@@ -1,8 +1,8 @@
-Congress trades — last 45d (2026-12-23)
+Congress trades — last 45d (2026-12-24)
 Most-traded by members:
-  PANW  4 trades  (3B/1S)
-  TRV  4 trades  (4B/0S)
-  NVDA  4 trades  (1B/3S)
-  AMAT  3 trades  (1B/2S)
-  CASY  3 trades  (3B/0S)
+  NVDA  52 trades  (21B/31S)
+  AMZN  47 trades  (31B/16S)
+  GOOGL  45 trades  (22B/23S)
+  AAPL  40 trades  (25B/15S)
+  JPM  38 trades  (15B/23S)
 Public disclosures · not investment advice · arkenlabs.eu
