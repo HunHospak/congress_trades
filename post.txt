@@ -1,8 +1,8 @@
-Congress trades — last 45d (2027-01-01)
+Congress trades — last 45d (2027-01-02)
 Most-traded by members:
-  NVDA  52 trades  (21B/31S)
-  AMZN  47 trades  (31B/16S)
+  NVDA  58 trades  (24B/34S)
+  AMZN  48 trades  (32B/16S)
+  AAPL  45 trades  (30B/15S)
   GOOGL  45 trades  (22B/23S)
-  AAPL  40 trades  (25B/15S)
   JPM  38 trades  (15B/23S)
 Public disclosures · not investment advice · arkenlabs.eu

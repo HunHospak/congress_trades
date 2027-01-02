@@ -1,339 +1,339 @@
 {
   "service": "congress_trades",
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T02:48:20+00:00",
+  "generated_at": "2027-01-02T02:43:19+00:00",
   "status": "partial",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "lookback_days": 45,
-    "recent_count": 3073,
+    "recent_count": 3115,
     "recent": [
       {
-        "ticker": "CVX",
-        "member": "Kevin Hern",
+        "ticker": "GOOG",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-17",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "side": "buy",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "KO",
-        "member": "Kevin Hern",
+        "ticker": "GOOG",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-17",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "side": "buy",
+        "amount_range": "$250,001 - $500,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "COST",
-        "member": "Kevin Hern",
+        "ticker": "GOOG",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-17",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "side": "buy",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "CSX",
-        "member": "Kevin Hern",
+        "ticker": "AMZN",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-12-01",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$50,001 - $100,000",
+        "traded_at": "2026-12-08",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-12-01",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-12-01",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-24",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$15,001 - $50,000",
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
         "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$50,001 - $100,000",
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$50,001 - $100,000",
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "ANT",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$100,001 - $250,000",
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "AAPL",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-11-16",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "AAPL",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
+        "amount_range": "$250,001 - $500,000",
         "traded_at": "2026-11-30",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "CSX",
-        "member": "Kevin Hern",
+        "ticker": "AAPL",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-17",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "side": "buy",
+        "amount_range": "$50,001 - $100,000",
+        "traded_at": "2026-12-01",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "CMI",
-        "member": "Kevin Hern",
+        "ticker": "AAPL",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
+        "amount_range": "$50,001 - $100,000",
+        "traded_at": "2026-12-04",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
+      },
+      {
+        "ticker": "AAPL",
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "side": "buy",
         "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-17",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "CMI",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-14",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "ETN",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "ETN",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-30",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "XOM",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "HD",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-11-27",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "traded_at": "2026-12-01",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
         "ticker": "INTC",
-        "member": "Kevin Hern",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
         "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-11-27",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "INTC",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-11",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "JPM",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "JPM",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-14",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "LOW",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "OGE",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$1,001 - $15,000",
         "traded_at": "2026-11-30",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "OGE",
-        "member": "Kevin Hern",
+        "ticker": "LULU",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
         "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-12-17",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "traded_at": "2026-12-08",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "OKE",
-        "member": "Kevin Hern",
+        "ticker": "MU",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
         "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "traded_at": "2026-11-17",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "ORLY",
-        "member": "Kevin Hern",
+        "ticker": "MU",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
         "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-17",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "traded_at": "2026-11-13",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "PSX",
-        "member": "Kevin Hern",
+        "ticker": "MSFT",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "PWR",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-14",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "ROK",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$100,001 - $250,000",
-        "traded_at": "2026-12-14",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "ROK",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$100,001 - $250,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "ROK",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
-        "amount_range": "$100,001 - $250,000",
-        "traded_at": "2026-11-27",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
-      },
-      {
-        "ticker": "STX",
-        "member": "Kevin Hern",
-        "chamber": "House",
-        "side": "sell",
+        "side": "buy",
         "amount_range": "$1,001 - $15,000",
-        "traded_at": "2026-11-30",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "traded_at": "2026-12-10",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "STX",
-        "member": "Kevin Hern",
+        "ticker": "MSFT",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-15",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "side": "buy",
+        "amount_range": "$1,001 - $15,000",
+        "traded_at": "2026-12-10",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "TXN",
-        "member": "Kevin Hern",
+        "ticker": "MSFT",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
         "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-11-27",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "traded_at": "2026-12-01",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "TXN",
-        "member": "Kevin Hern",
+        "ticker": "NFLX",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
-        "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-12-11",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "side": "buy",
+        "amount_range": "$50,001 - $100,000",
+        "traded_at": "2026-12-08",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       },
       {
-        "ticker": "TJX",
-        "member": "Kevin Hern",
+        "ticker": "NFLX",
+        "member": "Cleo Fields",
         "chamber": "House",
-        "side": "sell",
+        "side": "buy",
         "amount_range": "$15,001 - $50,000",
-        "traded_at": "2026-11-27",
-        "disclosed_at": "2026-12-22",
-        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf"
+        "traded_at": "2026-11-19",
+        "disclosed_at": "2026-12-31",
+        "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036842.pdf"
       }
     ],
     "most_traded": [
       {
         "ticker": "NVDA",
-        "trades": 52,
-        "buys": 21,
-        "sells": 31
+        "trades": 58,
+        "buys": 24,
+        "sells": 34
       },
       {
         "ticker": "AMZN",
-        "trades": 47,
-        "buys": 31,
+        "trades": 48,
+        "buys": 32,
         "sells": 16
+      },
+      {
+        "ticker": "AAPL",
+        "trades": 45,
+        "buys": 30,
+        "sells": 15
       },
       {
         "ticker": "GOOGL",
         "trades": 45,
         "buys": 22,
         "sells": 23
-      },
-      {
-        "ticker": "AAPL",
-        "trades": 40,
-        "buys": 25,
-        "sells": 15
       },
       {
         "ticker": "JPM",
@@ -343,9 +343,9 @@
       },
       {
         "ticker": "MSFT",
-        "trades": 34,
-        "buys": 23,
-        "sells": 11
+        "trades": 36,
+        "buys": 26,
+        "sells": 10
       },
       {
         "ticker": "XOM",
@@ -358,6 +358,12 @@
         "trades": 31,
         "buys": 15,
         "sells": 16
+      },
+      {
+        "ticker": "GOOG",
+        "trades": 30,
+        "buys": 19,
+        "sells": 11
       },
       {
         "ticker": "UNH",
@@ -378,15 +384,9 @@
         "sells": 15
       },
       {
-        "ticker": "GOOG",
-        "trades": 27,
-        "buys": 16,
-        "sells": 11
-      },
-      {
         "ticker": "MU",
-        "trades": 25,
-        "buys": 11,
+        "trades": 27,
+        "buys": 13,
         "sells": 14
       },
       {
@@ -406,6 +406,12 @@
         "trades": 22,
         "buys": 10,
         "sells": 12
+      },
+      {
+        "ticker": "NFLX",
+        "trades": 21,
+        "buys": 13,
+        "sells": 8
       },
       {
         "ticker": "AMAT",
@@ -438,28 +444,28 @@
         "sells": 13
       },
       {
+        "ticker": "INTC",
+        "trades": 19,
+        "buys": 9,
+        "sells": 10
+      },
+      {
         "ticker": "GE",
         "trades": 19,
         "buys": 3,
         "sells": 16
       },
       {
-        "ticker": "INTC",
-        "trades": 18,
-        "buys": 8,
-        "sells": 10
-      },
-      {
-        "ticker": "NFLX",
-        "trades": 18,
-        "buys": 10,
-        "sells": 8
-      },
-      {
         "ticker": "PANW",
         "trades": 18,
         "buys": 10,
         "sells": 8
+      },
+      {
+        "ticker": "TSM",
+        "trades": 17,
+        "buys": 11,
+        "sells": 6
       },
       {
         "ticker": "AMD",
@@ -484,12 +490,6 @@
         "trades": 16,
         "buys": 14,
         "sells": 2
-      },
-      {
-        "ticker": "TSM",
-        "trades": 16,
-        "buys": 10,
-        "sells": 6
       }
     ],
     "top_members": [
@@ -508,6 +508,14 @@
         "buys": 37,
         "sells": 32,
         "buy_bias": 0.54
+      },
+      {
+        "member": "Cleo Fields",
+        "chamber": "House",
+        "trades": 44,
+        "buys": 41,
+        "sells": 3,
+        "buy_bias": 0.93
       },
       {
         "member": "Kevin Hern",
@@ -534,14 +542,6 @@
         "buy_bias": 0.65
       },
       {
-        "member": "Josh Gottheimer",
-        "chamber": "House",
-        "trades": 2,
-        "buys": 0,
-        "sells": 2,
-        "buy_bias": 0.0
-      },
-      {
         "member": "Thomas H. Kean",
         "chamber": "House",
         "trades": 1,
@@ -551,6 +551,66 @@
       }
     ],
     "by_ticker": {
+      "GOOG": {
+        "trades": 30,
+        "buys": 19,
+        "sells": 11
+      },
+      "AMZN": {
+        "trades": 48,
+        "buys": 32,
+        "sells": 16
+      },
+      "ANT": {
+        "trades": 14,
+        "buys": 14,
+        "sells": 0
+      },
+      "AAPL": {
+        "trades": 45,
+        "buys": 30,
+        "sells": 15
+      },
+      "INTC": {
+        "trades": 19,
+        "buys": 9,
+        "sells": 10
+      },
+      "LULU": {
+        "trades": 8,
+        "buys": 6,
+        "sells": 2
+      },
+      "MU": {
+        "trades": 27,
+        "buys": 13,
+        "sells": 14
+      },
+      "MSFT": {
+        "trades": 36,
+        "buys": 26,
+        "sells": 10
+      },
+      "NFLX": {
+        "trades": 21,
+        "buys": 13,
+        "sells": 8
+      },
+      "NVDA": {
+        "trades": 58,
+        "buys": 24,
+        "sells": 34
+      },
+      "SPCX": {
+        "trades": 15,
+        "buys": 13,
+        "sells": 2
+      },
+      "TSM": {
+        "trades": 17,
+        "buys": 11,
+        "sells": 6
+      },
       "CVX": {
         "trades": 6,
         "buys": 4,
@@ -590,11 +650,6 @@
         "trades": 8,
         "buys": 5,
         "sells": 3
-      },
-      "INTC": {
-        "trades": 18,
-        "buys": 8,
-        "sells": 10
       },
       "JPM": {
         "trades": 38,
@@ -781,20 +836,10 @@
         "buys": 22,
         "sells": 23
       },
-      "GOOG": {
-        "trades": 27,
-        "buys": 16,
-        "sells": 11
-      },
       "MO": {
         "trades": 4,
         "buys": 3,
         "sells": 1
-      },
-      "AMZN": {
-        "trades": 47,
-        "buys": 31,
-        "sells": 16
       },
       "AFCL": {
         "trades": 1,
@@ -881,11 +926,6 @@
         "buys": 1,
         "sells": 1
       },
-      "ANT": {
-        "trades": 2,
-        "buys": 2,
-        "sells": 0
-      },
       "APG": {
         "trades": 2,
         "buys": 1,
@@ -895,11 +935,6 @@
         "trades": 12,
         "buys": 6,
         "sells": 6
-      },
-      "AAPL": {
-        "trades": 40,
-        "buys": 25,
-        "sells": 15
       },
       "AMAT": {
         "trades": 21,
@@ -2136,11 +2171,6 @@
         "buys": 7,
         "sells": 7
       },
-      "LULU": {
-        "trades": 7,
-        "buys": 5,
-        "sells": 2
-      },
       "LITE": {
         "trades": 3,
         "buys": 1,
@@ -2271,16 +2301,6 @@
         "buys": 2,
         "sells": 0
       },
-      "MU": {
-        "trades": 25,
-        "buys": 11,
-        "sells": 14
-      },
-      "MSFT": {
-        "trades": 34,
-        "buys": 23,
-        "sells": 11
-      },
       "MRNA": {
         "trades": 2,
         "buys": 1,
@@ -2346,11 +2366,6 @@
         "buys": 4,
         "sells": 3
       },
-      "NFLX": {
-        "trades": 18,
-        "buys": 10,
-        "sells": 8
-      },
       "NEM": {
         "trades": 7,
         "buys": 5,
@@ -2410,11 +2425,6 @@
         "trades": 3,
         "buys": 1,
         "sells": 2
-      },
-      "NVDA": {
-        "trades": 52,
-        "buys": 21,
-        "sells": 31
       },
       "NXPI": {
         "trades": 6,
@@ -2826,11 +2836,6 @@
         "buys": 3,
         "sells": 3
       },
-      "SPCX": {
-        "trades": 9,
-        "buys": 7,
-        "sells": 2
-      },
       "SPB": {
         "trades": 2,
         "buys": 2,
@@ -2900,11 +2905,6 @@
         "trades": 3,
         "buys": 2,
         "sells": 1
-      },
-      "TSM": {
-        "trades": 16,
-        "buys": 10,
-        "sells": 6
       },
       "TPR": {
         "trades": 6,
@@ -3477,9 +3477,9 @@
         "sells": 0
       },
       "UTZ": {
-        "trades": 2,
+        "trades": 1,
         "buys": 0,
-        "sells": 2
+        "sells": 1
       },
       "VLTO": {
         "trades": 1,
@@ -3505,7 +3505,7 @@
     "source_coverage": {
       "House": "official_public_PTR_PDF_sample",
       "Senate": "unavailable",
-      "reports_in_window": 66,
+      "reports_in_window": 68,
       "reports_attempted": 20,
       "reports_with_supported_stock_rows": 7,
       "methodology": "Latest bounded House PTR sample; explicit stock tickers only. Scanned/unsupported rows excluded; amendments may repeat transactions."
